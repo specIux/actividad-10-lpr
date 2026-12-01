@@ -1,0 +1,28 @@
+# ---------------------------------------------------------------------------
+# Actividad 10 - LPR 2026
+# Archivos y carpetas que no deben versionarse
+# ---------------------------------------------------------------------------
+
+# Ejecutables y archivos compilados
+*.exe
+*.msi
+*.dll
+*.o
+*.obj
+
+# Configuracion de editores / IDE
+.vscode/
+.idea/
+
+# Entornos y cache de Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+
+# Archivos temporales del sistema
+Thumbs.db
+.DS_Store
+*.tmp
+*.log
